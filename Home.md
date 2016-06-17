@@ -1,1 +1,1 @@
-Welcome to the GatewayRAMTools wiki!
+Ready to get started? [Click Here](https://github.com/xJam-es/GatewayRAMTools/wiki/Getting-Started)
