@@ -1,4 +1,4 @@
-Ready to get started? [Click Here](https://github.com/xJam-es/GatewayRAMTools/wiki/Getting-Started)
+**Ready to get started? [Click Here](https://github.com/xJam-es/GatewayRAMTools/wiki/Getting-Started)**
 
 ### Screenshots
 ![Main Window](https://cloud.githubusercontent.com/assets/16966330/16155153/fae7f4f2-34a5-11e6-8c69-1fd9ad69a2f5.png)
