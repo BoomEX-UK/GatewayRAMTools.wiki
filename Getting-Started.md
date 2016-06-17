@@ -7,7 +7,7 @@ Gateway RAM Tools is very simple to get started with. You just need the followin
 * A PC with Windows Compatibility installed (Mono/Wine etc)
 
 # Installation
-Head to the [latest release](https://github.com/xJam-es/GatewayRAMTools/releases/latest) page and download the .zip file. Make sure you extract all of the files into the same folder.
+Head to the [latest release](https://github.com/xJam-es/GatewayRAMTools/releases/latest) page and download the GatewayRAMTools(..).zip file. Make sure you extract all of the files into the same folder.
 
 Just double click the GatewayRAMTools.exe to get started!
 
