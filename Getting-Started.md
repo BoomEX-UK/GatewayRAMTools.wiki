@@ -1,6 +1,6 @@
 # Requirements
 Gateway RAM Tools is very simple to get started with. You just need the following:
-* Nintendo 3DS with the latest Gateway set-up and free space for RAM Dumps 
+* Nintendo 3DS with the latest [Gateway 3DS](http://www.gateway-3ds.com/) set-up and free space for RAM Dumps 
 * Windows PC (XP and upwards)
 * Dot Net Installed with a minimum version of 4
 -or-
